@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Kill On Site Forever
+## Notes: A personal kill list that allows you to place a target on those enemies you really want to kill all the time
+## Version: 1.0
+## SavedVariables: KillOnSiteForeverDB
+## IconTexture: Interface\AddOns\KillOnSiteForever\Media\Icon.tga
+
+Database.lua
+Transfer.lua
+TransferWindow.lua
+Window.lua
+Minimap.lua
+Nameplates.lua
+HUD.lua
+Menus.lua
+Main.lua
